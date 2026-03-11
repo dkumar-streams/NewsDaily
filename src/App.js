@@ -1,25 +1,34 @@
-import logo from './logo.svg';
+import Navbar from './components/Navbar';
 import './App.css';
+import News from './components/Newsk';
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+} from "react-router-dom";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import React, { Component } from 'react'
+
+export default class App extends Component {
+  apikey=process.env.REACT_APP_NEWS_API
+  render() {
+    return (
+      <div>
+        <Router>
+        <Navbar/>
+        
+        <Routes>
+          <Route exact path="/" element={<News key="home" apikey={this.apikey} pageSize={5} country="us" category="general"/>}></Route>
+          <Route exact path="/sports" element={<News key="sports" apikey={this.apikey} pageSize={5} country="us" category="sports"/>}/>
+          <Route exact path="/business" element={<News key="business" apikey={this.apikey} pageSize={5} country="us" category="business"/>}/>
+          <Route exact path="/entertainment" element={<News key="entertainment" apikey={this.apikey} pageSize={5} country="us" category="entertainment"/>}/>
+          <Route exact path="/science" element={<News key="science" apikey={this.apikey} pageSize={5} country="us" category="science"/>}/>
+          <Route exact path="/technology" element={<News key="technology" apikey={this.apikey} pageSize={5} country="us" category="technology"/>}/>
+          <Route exact path="/general" element={<News key="general" apikey={this.apikey} pageSize={5} country="us" category="general"/>}/>
+          <Route exact path="/health" element={<News key="health" apikey={this.apikey} pageSize={5} country="us" category="health"/>}/>
+        </Routes>
+        </Router>
+      </div>
+    )
+  }
 }
-
-export default App;

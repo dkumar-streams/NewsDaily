@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": "news-com-au",
+        "name": "News.com.au"
+      },
+      "author": "Tyson Otto",
+      "title": "‘There’d be hell’: Australia hypocrisy exposed",
+      "description": "Australian cricket commentators are being called out for so-called hypocrisy after the Boxing Day Test debacle.",
+      "url": "https://www.news.com.au/sport/cricket/thered-be-hell-australian-called-out-for-cricket-hypocrisy/news-story/aff5a5af0016de725851227cf6267a6f",
+      "urlToImage": "https://content.api.news/v3/images/bin/d6fa85108f3df78533657083e7e4c5a6",
+      "publishedAt": "2025-12-28T03:12:00Z",
+      "content": "Australian cricket commentators are being called out for so-called hypocrisy after the Boxing Day Test debacle. \r\nAustralia was rolled twice in 80 overs as England won its first Test on Aussie soil f… [+4272 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-sport",
+        "name": "BBC Sport"
+      },
+      "author": null,
+      "title": "The Ashes: MCG curator Matthew Fox in 'state of shock' over two-day Test",
+      "description": "Melbourne Cricket Ground head curator Matthew Page says he was in a “state of shock” during England’s two-day defeat of Australia in the Boxing Day Test.",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/ckgkd2gzq4xo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9160/live/c9185e80-e37d-11f0-92d1-f34465bfc5bf.jpg",
+      "publishedAt": "2025-12-28T00:22:16.4974468Z",
+      "content": "This is not the first time the Melbourne pitch for an Ashes Test has been criticised. In the drawn match of 2017, the surface did not offer enough assistance for the bowlers, resulting in a dull cont… [+2107 chars]"
+    },
+    {
+      "source": {
+        "id": "australian-financial-review",
+        "name": "Australian Financial Review"
+      },
+      "author": "Oliver Caffrey",
+      "title": "Boxing Day Test to cost Cricket Australia as Stokes lashes MCG pitch",
+      "description": "Cricket Australia is counting the cost of the lopsided Ashes contest after the Melbourne pitch was slammed by captains Ben Stokes and Steve Smith",
+      "url": "http://www.afr.com/companies/sport/short-circuit-test-to-cost-ca-millions-as-stokes-lashes-mcg-pitch-20251228-p5nqbx",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2856%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_131%2C$y_250/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/07c9e93a76054843ae148e52cdd2b472b1096a7c",
+      "publishedAt": "2025-12-27T22:38:31Z",
+      "content": "After the second two-day Test of the summer, Australian players will return to the Melbourne Cricket Ground to sign autographs for fans who were instead hoping to watch them play out in the middle.\r\n… [+198 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-sport",
+        "name": "BBC Sport"
+      },
+      "author": null,
+      "title": "Stephan Shemilt Ashes column: Why MCG's two-dayer was no less of a Test",
+      "description": "BBC Sport chief cricket reporter Stephan Shemilt reflects on the chaos of the Boxing Day Test, which England won inside two days.",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/c7vm2e1deeqo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bfbb/live/e41080e0-e324-11f0-aae2-2191c0e48a3b.jpg",
+      "publishedAt": "2025-12-27T13:22:22.873864Z",
+      "content": "In a glass case on the third floor of the Melbourne Cricket Ground sits a neon pink suit worn by Robbie Williams for his show at the 2022 AFL grand final.\r\nThe Robster's performance in front of 100,0… [+1949 chars]"
+    },
+    {
+      "source": {
+        "id": "espn-cric-info",
+        "name": "ESPN Cric Info"
+      },
+      "author": null,
+      "title": "PCB hands Umar Akmal three-year ban from all cricket | ESPNcricinfo.com",
+      "description": "Penalty after the batsman pleaded guilty to not reporting corrupt approaches | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/29103103/pcb-hands-umar-akmal-three-year-ban-all-cricket",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1099495_800x450.jpg",
+      "publishedAt": "2020-04-27T11:41:47Z",
+      "content": "Umar Akmal's troubled cricket career has hit its biggest roadblock yet, with the PCB handing him a ban from all representative cricket for three years after he pleaded guilty of failing to report det… [+1506 chars]"
+    },
+    {
+      "source": {
+        "id": "espn-cric-info",
+        "name": "ESPN Cric Info"
+      },
+      "author": null,
+      "title": "What we learned from watching the 1992 World Cup final in full again | ESPNcricinfo.com",
+      "description": "Wides, lbw calls, swing - plenty of things were different in white-ball cricket back then | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/28970907/learned-watching-1992-world-cup-final-full-again",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1219926_1296x729.jpg",
+      "publishedAt": "2020-03-30T15:26:05Z",
+      "content": "Last week, we at ESPNcricinfo did something we have been thinking of doing for eight years now: pretend-live ball-by-ball commentary for a classic cricket match. We knew the result, yes, but we tried… [+6823 chars]"
+    }
+  ]
+}
